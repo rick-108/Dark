@@ -1,0 +1,6 @@
+{
+  "name": "محاكاة عالم الظلام الحيوية - Dark World AI Life",
+  "description": "محاكاة حيوية اصطناعية لعالم ظلام تتطور فيه الكائنات عبر الجينات والشبكات العصبية والذكاء الاصطناعي التكيّفي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
